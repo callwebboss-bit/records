@@ -125,6 +125,15 @@ select option{background:var(--bg3);color:var(--white);}
 .err-msg{display:none;font-size:11px;color:#fca5a5;margin-top:5px;font-weight:600;}
 .err-visible{display:block;}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+/* תיקון ספציפי לתיבות סימון כדי שיופיעו ויעבדו */
+input[type="checkbox"] {
+    -webkit-appearance: checkbox !important;
+    appearance: checkbox !important;
+    width: 18px !important;
+    height: 18px !important;
+    cursor: pointer;
+    margin-top: 4px;
+}
 
 /* ── BADGES ── */
 .badge{display:inline-block;font-size:11px;font-weight:800;padding:3px 10px;border-radius:5px;letter-spacing:.4px;}
